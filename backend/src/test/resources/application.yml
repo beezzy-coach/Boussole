@@ -1,0 +1,5 @@
+# Les tests @WebMvcTest ne démarrent ni la base ni Flyway.
+boussole:
+  demo-student-email: demo@boussole.dev
+  cors:
+    allowed-origins: http://localhost:4200
